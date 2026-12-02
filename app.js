@@ -45,7 +45,7 @@ const state = {
 // ===== 3. تعريف الخدمات في مكان واحد - عشان منكررش الكود =====
 const SERVICES = [
   { file: "hospitals.geojson", type: "hospital", icon: "🏥", label: "مستشفى" },
-  { file: "schools.geojson", type: "school", icon: "🏫", label: "مدرسة" },
+  { file: "school.geojson", type: "school", icon: "🏫", label: "مدرسة" },
   { file: "pharmacy.geojson", type: "pharmacy", icon: "💊", label: "صيدلية" },
   { file: "mosques.geojson", type: "mosque", icon: "🕌", label: "مسجد" },
 ];
