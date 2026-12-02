@@ -1,5 +1,5 @@
 <h1 align="center">🗺️ Riyadh Services Map</h1>
-<p align="center"><b>Find the nearest hospital, school, pharmacy or mosque in Riyadh, route to it, and check where service coverage is missing.</b><br>خريطة تفاعلية لخدمات الرياض: أقرب خدمة، أقصر طريق، وتحليل التغطية</p>
+<p align="center"><b>Find the nearest hospital, school, pharmacy or mosque in Riyadh, route to it, and check where service coverage is missing.</b></p>
 
 <p align="center">
   <a href="https://mawadrezk.github.io/riyadh-map-services/"><img src="https://img.shields.io/badge/Live_Demo-Open_the_map-1976d2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live demo"></a>
