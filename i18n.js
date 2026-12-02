@@ -28,6 +28,7 @@
     'قمر صناعي': 'Satellite',
     'توجه زي جوجل ماب': 'Directions in Google Maps',
     'أقرب 3': 'Nearest 3',
+    'أقرب': 'Nearest',
     'مفيش نتايج': 'No results',
     'مكانك هنا': 'Your location',
     'أنت هنا': 'You are here',
@@ -72,6 +73,7 @@
     'اسمح للمتصفح يوصل لمكانك': 'Please allow location access'
   };
   var PH = [
+    [/قمر (Google|Mapbox)/g, '$1 satellite'],
     [/تم تحميل (\d+) خدمة حقيقية من الرياض/g, 'Loaded $1 real services in Riyadh'],
     [/(?<![\u0600-\u06FF])عدد الخدمات المعروضة:/g, 'Services shown:'],
     [/(?<![\u0600-\u06FF])طول الخط:/g, 'Line length:'],
@@ -158,6 +160,7 @@
   function setLang(l) {
     lang = l;
     if (!NOBTN) { try { localStorage.setItem('mapLang', l); } catch (e) {} }
+    if (!NOBTN) document.documentElement.dir = l === 'en' ? 'ltr' : 'rtl';
     if (l === 'en') scan(document); else restore();
     label();
   }
@@ -173,6 +176,7 @@
       btn.addEventListener('click', function () { setLang(lang === 'en' ? 'ar' : 'en'); });
       document.body.appendChild(btn); label();
     }
+    if (!NOBTN && lang === 'en') document.documentElement.dir = 'ltr';
     if (lang === 'en') scan(document);
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
